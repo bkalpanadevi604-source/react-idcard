@@ -1,0 +1,104 @@
+body {
+  font-family: Verdana, sans-serif;
+  background-color: #6fb9b9; /* Light blue background */
+  display: flex;
+  justify-content: center; /* Center the card horizontally */
+  align-items: center; /* Center the card vertically */
+  height: 100vh; /* Full viewport height */
+  margin: 0; /* Remove default margin */
+}
+
+/* Main container for the student ID card */
+.student_id {
+  width: 520px; /* Increased width for the card */
+  background-color: #fff; /* White background */
+  border-radius: 25px; /* Rounded corners */
+  overflow: hidden; /* Hide overflow content */
+  box-shadow: 1px 0px 0px #a9a39e, 0px 1px 0px #a9a39e,
+              2px 1px 0px #a9a39e, 1px 2px 0px #a9a39e,
+              3px 2px 0px #958b83, 2px 3px 0px #958b83,
+              4px 3px 0px #93867c, 3px 4px 0px #93867c,
+              5px 4px 0px #93867c, 4px 5px 0px #93867c; /* 3d box-shadow effect */
+            margin: 20px;
+            }
+
+/* Top section styling */
+.top_section {
+  display: flex; /* Flexbox layout */
+  padding: 30px; /* Increased padding inside the top section */
+  background: linear-gradient(to right, #e84610, #ffffff); /* Gradient to right gradient */
+  color: white; /* White text color */
+}
+
+/* Profile photo styling */
+.profile_photo {
+  flex-shrink: 0; /* Prevent photo from shrinking */
+}
+
+.profile_photo img {
+  width: 125px; /* Increased width for the photo */
+  height: 125px; /* Increased height for the photo */
+  border-radius: 50%; /* Circular photo */
+  border: 2px solid #fff; /* White border */
+  object-fit: cover; /* Stop image from skewing */
+}
+
+/* Student name section */
+.student_name {
+  margin-left: 20px; /* Space between photo and name */
+  display: flex;
+  flex-direction: column; /* Stack name and age vertically */
+  justify-content: center; /* Center vertically */
+}
+
+.student_info {
+  list-style: none; /* Remove bullet points */
+  padding: 0; /* Remove padding */
+  margin: 0; /* Remove margin */
+      margin-left: 10px;
+    margin-top: 40px;
+}
+
+/* Student name styling */
+.student_info .name {
+  font-size: 1.5em; /* Larger font size */
+  font-weight: bold; /* Bold text */
+}
+
+/* Student age styling */
+.student_info .age {
+  font-size: 1.1em; /* Larger font size */
+  margin-top: 5px; /* Space above age */
+}
+
+/* Bottom section styling */
+.bottom_section {
+  padding: 30px; /* Increased padding inside the bottom section */
+}
+
+.student_details {
+  margin-top: 10px; /* Space above details */
+  
+}
+
+.student_details ul {
+  list-style: none; /* Remove bullet points */
+  padding: 0; /* Remove padding */
+  margin: 0; /* Remove margin */
+}
+
+/* Styling for each detail */
+.student_details li {
+  margin-bottom: 10px; /* Space below each detail */
+  font-size: 1.1em; /* Larger font size for details */
+  color: #555; /* Dark grey text */
+}
+
+span {
+  font-weight: bold;
+}
+.idcard_continer{
+		display: flex;
+	    flex-wrap: wrap;
+
+}
